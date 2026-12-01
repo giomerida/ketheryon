@@ -1577,3 +1577,50 @@
   }
 
 }
+
+/* WHATSAPP FLOAT BUTTON */
+
+.whatsapp-float{
+  position:fixed;
+  width:62px;
+  height:62px;
+  right:30px;
+  bottom:30px;
+  background:#25D366;
+  color:#fff;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:100;
+  box-shadow:0 8px 25px rgba(0,0,0,.2);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.whatsapp-float svg{
+  width:34px;
+  height:34px;
+}
+
+.whatsapp-float:hover{
+  transform:translateY(-5px) scale(1.05);
+  box-shadow:0 12px 30px rgba(37,211,102,.35);
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .whatsapp-float{
+    width:54px;
+    height:54px;
+    right:18px;
+    bottom:90px;
+  }
+
+  .whatsapp-float svg{
+    width:30px;
+    height:30px;
+  }
+
+}
